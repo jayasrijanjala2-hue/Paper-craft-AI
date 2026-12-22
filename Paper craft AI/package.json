@@ -1,0 +1,12 @@
+{
+  "name": "paper-craft-ai",
+  "version": "1.0.0",
+  "description": "Paper Craft AI is a full-stack educational hackathon project that helps teachers generate structured exam question papers from an existing SQLite question bank and their own syllabus or lecture notes.",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
